@@ -1,0 +1,54 @@
+@font-face {
+  font-family: "Vazir";
+  src: url("./assets/fonts/Vazir.ttf") format('truetype');
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("./assets/fonts/Poppins-Bold.ttf") format('truetype');
+}
+
+:root {
+  --bg: #080b14;
+  --card: rgba(255,255,255,0.08);
+  --border: rgba(255,255,255,0.15);
+  --text: #fff;
+  --primary: #4f7cff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  direction:rtl;
+  background:var(--bg);
+  color:white;
+  overflow-x:hidden;
+  font-family:"Vazir";
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+ul{
+  list-style:none;
+}
+
+section{
+  padding:120px 8%;
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#4f7cff;
+  border-radius:20px;
+}

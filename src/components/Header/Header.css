@@ -1,0 +1,215 @@
+.header{
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 95%;
+  max-width: 1400px;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 30px;
+
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 25px;
+
+  z-index: 1000;
+}
+
+
+.logo{
+  position: absolute;
+  left: 30px;
+
+  display: flex;
+  align-items: center;
+}
+
+.logo img{
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 28px;
+}
+
+.nav li{
+  list-style: none;
+}
+
+.nav li a{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.nav li a:hover{
+  color: #4f7cff;
+  transform: translateY(-2px);
+}
+
+.nav li a svg{
+  font-size: 14px;
+}
+
+
+.menu-btn{
+  display: none;
+
+  position: absolute;
+  right: 30px;
+
+  width: 45px;
+  height: 45px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,.08);
+
+  backdrop-filter: blur(12px);
+
+  color: white;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.menu-btn:hover{
+  background: rgba(255,255,255,.15);
+}
+
+
+@media (max-width: 1100px){
+
+  .nav{
+    gap: 18px;
+  }
+
+  .nav li a{
+    font-size: 14px;
+  }
+
+}
+
+
+@media (max-width: 992px){
+
+  .menu-btn{
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav{
+    position: fixed;
+
+    top: 95px;
+    right: -110%;
+
+    width: 300px;
+    height: calc(100vh - 120px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    gap: 25px;
+
+    padding-top: 40px;
+
+    background: rgba(255,255,255,.08);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255,255,255,.15);
+
+    border-radius: 25px;
+
+    transition: .4s ease;
+  }
+
+  .nav.active{
+    right: 20px;
+  }
+
+  .nav li{
+    width: 100%;
+    padding: 0 25px;
+  }
+
+  .nav li a{
+    width: 100%;
+
+    padding: 14px 18px;
+
+    border-radius: 15px;
+
+    transition: .3s;
+  }
+
+  .nav li a:hover{
+    background: rgba(255,255,255,.08);
+    transform: none;
+  }
+
+}
+
+
+@media (max-width: 480px){
+
+  .header{
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .logo{
+    left: 20px;
+  }
+
+  .logo img{
+    width: 100px;
+    height: 100px;
+  }
+
+  .menu-btn{
+    right: 20px;
+  }
+
+  .nav{
+    width: 260px;
+  }
+
+}
